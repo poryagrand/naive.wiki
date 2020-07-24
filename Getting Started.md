@@ -9,9 +9,9 @@ in `App` folder , there are some base folders like:
 * `Controller` : contains the controller php files. the controller files extension is `.controller.php` and can be nested in subfolders.
 * `DataBase` : contains an object of database connection. each model will connect to these refrences. the extension of files is `.db.php`.
 * `Filter` : it contains functions that filter data of requests or columns . its extension is `.filter.php`.
-* `Group` : contains difinition of routing groups . it accepts general middlewares , parameters and other options that will apply to all its child routes. its extension is `.group.php`.
+* `Group` : contains definition of routing groups . it accepts general middlewares , parameters and other options that will apply to all its child routes. its extension is `.group.php`.
 * `MiddleWare` : middlewares are call before sending request to route processor. each route(controller) or group can accept multiple midlewares. its extension is `.middleware.php`.
-* `Language` : naive is basicaly multilanguage. this folder contains json files of languages. the file name format is `[Language symbol like 'en'].json` . the file structure has 5 main keyword. the name of language (`name`) , the default font name of this language (`font`) , the representation image file name of language (`icon`) , the direction of html text (`direction`) and the dictionary of words that contains the words wants to translate in each language (`keywords`) . `keyword` can be hirachical and in accessing it , you can use `. (dot)`.
+* `Language` : naive basically is multi language. this folder contains json files of languages. the file name format is `[Language symbol like 'en'].json` . the file structure has 5 main keyword. the name of language (`name`) , the default font name of this language (`font`) , the representation image file name of language (`icon`) , the direction of html text (`direction`) and the dictionary of words that contains the words wants to translate in each language (`keywords`) . `keyword` can be hirachical and in accessing it , you can use `. (dot)`.
 * `Others` : this folder can contains every functions that want to create yourself for your project. this files must be included inside your `app.php` file.
 
 
