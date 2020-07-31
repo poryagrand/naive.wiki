@@ -104,4 +104,5 @@ Base::filter("example.password",function(
 ```
 in the above example, you can see that a password filter is created. it checks the password strength in just setting value that is not for initial load data from database. 
 
-    ℹ️ the `Base::NoChange` tells the model to not change the value and keep the previous value and not to trigger the `modified` flag.
+    ℹ️ the `Base::NoChange` tells the model to not change the value and keep the previous value;
+    also  not to trigger the `modified` flag.
